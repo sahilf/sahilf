@@ -6,6 +6,10 @@ I like taking things from zero to one, owning them end to end, and making them f
 
 ## Featured projects
 
+### 💸 Cash Flow Planner: personal finance with bank sync and an AI connector
+
+[**cash-flow-planner**](https://github.com/sahilf/cash-flow-planner): a self-hosted app that walks every upcoming paycheck, bill and credit card payment day by day and shows whether checking stays healthy. A Gmail Apps Script forwards bank alert emails, which are parsed to keep balances and card statements in sync without double counting. An MCP server with OAuth 2.1 (PKCE, Google sign-in) lets Claude and Gemini read and update it. FastAPI, SQLAlchemy, Postgres, React, deployed on Vercel, Render and Supabase.
+
 ### 🕷️ SpyderStack: a job search engine
 
 Built with [Shravan Bhat](https://github.com/pseudou). A distributed Go crawler collects 100,000+ job listings a day from 250+ company career pages in under 15 minutes on 8 cores, using goroutines, Redis pub/sub, and batched MongoDB writes. Users search them through a Go API and a Flutter web app.
